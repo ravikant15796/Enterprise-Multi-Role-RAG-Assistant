@@ -5,7 +5,8 @@ A production-style internal knowledge assistant with retrieval-augmented generat
 
 Built to answer a real enterprise question: *how do you let employees ask an AI questions about company documents without leaking HR salary data to Sales or board strategy to Engineering?*
 
-![Chat](https://claude.ai/chat/screenshots/chat.png)
+<img width="3932" height="1994" alt="chat" src="https://github.com/user-attachments/assets/36feb028-6875-414f-91a1-26414d9e73f4" />
+
 
 ## Why this stands out
 
@@ -34,8 +35,9 @@ The provider abstraction (`src/generation/`) means the model backend is isolated
 ## Role-based access control
 
 Every document is classified into one of five levels, and access is enforced when chunks are retrieved — a user without permission never sees the content, and the model never sees it either.
+<img width="3946" height="1514" alt="permission" src="https://github.com/user-attachments/assets/5ed9726e-e02d-47f0-855e-fec42d94ea02" />
 
-![Admin permission matrix](https://claude.ai/chat/screenshots/permission-matrix.png)
+
 
 | Level                    | Who can read        | Example content                              |
 | ------------------------ | ------------------- | -------------------------------------------- |
@@ -53,15 +55,22 @@ These are live screenshots from the deployed demo, not mockups:
 
 **Audit trail** — every query is logged with role, action, and access outcome:
 
-![Recent activity](https://claude.ai/chat/screenshots/recent-activity.png)
+
+<img width="3922" height="1984" alt="recent_activity" src="https://github.com/user-attachments/assets/4c85feac-b7b0-40c5-b1e5-195fe5e6b70f" />
+
 
 **Analytics dashboard** — query volume, denial rate, and the specific documents users keep getting bounced from:
 
-![Usage analytics](https://claude.ai/chat/screenshots/usage-analytics.png)
+
+<img width="3910" height="1998" alt="usage_analytics" src="https://github.com/user-attachments/assets/a063492b-8ae7-415c-a29c-54970b180fc3" />
+
 
 **Login with seeded demo roles** for quick evaluation (Executive, HR, Finance, Sales, Engineering, and a multi-role VP Finance account):
 
-![Login](https://claude.ai/chat/screenshots/login.png)
+
+
+<img width="1008" height="1674" alt="login" src="https://github.com/user-attachments/assets/473e0c03-330d-4287-856d-24020a9c28da" />
+
 
 ## Demo walkthrough
 
